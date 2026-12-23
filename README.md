@@ -85,7 +85,8 @@ Itens que ainda estão como exemplo ou faltando:
 - [ ] Preencher Instagram e e-mail reais no `CONFIG`.
 - [ ] Substituir os **depoimentos de exemplo** (`[Nome da cliente]`, `[Cidade]`, `[Depoimento...]`) por depoimentos reais.
 - [ ] Trocar os três círculos `[foto]` da seção "Processo" por fotos.
-- [ ] **Adicionar imagens que o HTML usa mas não estão no repositório:** `imagens/artesao1.jpeg` e `imagens/novelo-passo1.jpeg` (hoje aparecem quebradas) e `og-image.jpg` (prévia ao compartilhar o link).
+- [ ] **Adicionar imagens que o HTML usa mas não estão no repositório:** `imagens/novelo-passo1.jpeg` (hoje aparece quebrada) e `og-image.jpg` (prévia ao compartilhar o link).
+- [ ] A foto do artesão (`imagens/artesao1.jpeg`) **não está no repositório de propósito, por causa da LGPD** (uso de imagem de pessoa). Só adicione com autorização por escrito da pessoa fotografada. Enquanto isso, o `index.html` ainda aponta para esse arquivo, então a imagem aparece quebrada; o ideal é trocar por uma foto sem pessoas (mãos, novelos, peças) ou remover a referência.
 - [ ] Publicar a planilha e preencher `SHEET_CSV_URL`.
 - [ ] O aviso do `<noscript>` (linha 251 do `index.html`) usa `style=""` inline, que a CSP atual bloqueia. É só um detalhe visual para quem desativa o JavaScript; se quiser, mova para o `style.css`.
 - [ ] `robots.txt` e `sitemap.xml` ficam em `docs/`, mas os buscadores procuram na **raiz** do domínio. Ao publicar, copie-os para a raiz (ou configure a hospedagem para servi-los de lá).
